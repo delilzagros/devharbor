@@ -1,4 +1,4 @@
-"""DevHarbor bekçisi çalışıyor mu? (GitHub Actions her 30 dakikada çalıştırır)
+"""Cybergah Lab bekçisi çalışıyor mu? (GitHub Actions her 30 dakikada çalıştırır)
 
 Bekçi, gizli kayıt kanalındaki sabitlenmiş "nabız" mesajını 5 dakikada bir günceller.
 Bu betik o mesajın zamanına bakar; 30 dakikadan eskiyse bot üzerinden sahibine özel mesaj atar.
@@ -45,7 +45,7 @@ def main() -> int:
     bulunan = re.search(r"NABIZ:(\d+)", metin)
     if not bulunan:
         api(token, "sendMessage", chat_id=sahip,
-            text="⚠️ DevHarbor bekçisi: kayıt kanalında sabitlenmiş nabız mesajı bulunamadı. Bekçinin durumu bilinmiyor.")
+            text="⚠️ Cybergah Lab bekçisi: kayıt kanalında sabitlenmiş nabız mesajı bulunamadı. Bekçinin durumu bilinmiyor.")
         print("Nabız mesajı yok")
         return 0
 
@@ -60,7 +60,7 @@ def main() -> int:
         saat = int(yas_dk // 60)
         sure = f"{saat} saat {int(yas_dk % 60)} dakika" if saat else f"{int(yas_dk)} dakika"
         api(token, "sendMessage", chat_id=sahip, text=(
-            f"🔴 DevHarbor bekçisi {sure}dır çalışmıyor.\n\n"
+            f"🔴 Cybergah Lab bekçisi {sure}dır çalışmıyor.\n\n"
             "Bilgisayar kapalı, uykuda ya da internet kesik olabilir.\n"
             "Grup bu sürede kilitli: kimse testsiz giremez, dosya giremez.\n"
             "Ama spam/link taraması ve şikayetler bekçi açılana kadar işlenmez."))

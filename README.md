@@ -1,8 +1,7 @@
-# DevHarbor (moved)
+# Cybergah Lab
 
-The DevHarbor website now lives at **https://devharborhq.github.io** and our projects at
-**https://github.com/devharborhq**.
+An open lab for people who build: software, OSINT, security, AI and drones. Turkish, English and Kurdish.
 
-Join the community on Telegram: **https://t.me/devharborhq**
+Join the community on Telegram: **https://t.me/cybergahlab**
 
-This repository only keeps a redirect for the old address and a small uptime check for the group's guard bot.
+This repository only keeps a redirect for an old address and a small uptime check for the group's guard bot.
